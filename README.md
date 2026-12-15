@@ -14,11 +14,12 @@ x install bestline
 
 ## Code insight
 
-Total: **3,971** lines of code across **6** files in the top 5 languages.
+Total: **3,935** lines of code across **7** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 3,890 | 249 | 147 | 3 |
+| C | 3,529 | 258 | 147 | 3 |
+| Python | 325 | 19 | 60 | 1 |
 | CHeader | 49 | 0 | 7 | 1 |
 | Makefile | 32 | 4 | 9 | 1 |
 | Markdown | 0 | 184 | 40 | 1 |
@@ -34,18 +35,18 @@ Total: **3,971** lines of code across **6** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 19 · **Open PRs**: 3 · **Closed issues**: 13 · **Open issues**: 7 · **Commits**: 42
+- **Releases**: 0 · **Merged PRs**: 19 · **Open PRs**: 3 · **Closed issues**: 13 · **Open issues**: 7 · **Commits**: 43
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-19 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last720d | 2024-12-24 | 0 | 1 | 2 | 0 | 2 | 1 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-16 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last180d | 2026-06-18 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 360d | 2025-12-20 | 0 | 0 | 1 | 0 | 1 | 1 |
+| last720d | 2024-12-25 | 0 | 1 | 2 | 0 | 2 | 2 |
 
 ## Improve this data
 
@@ -56,4 +57,4 @@ Install metadata for bestline lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:31:39Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:23:26Z._
