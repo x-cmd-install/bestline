@@ -4,11 +4,11 @@
   binname: bestline
   visiblename: bestline
   version: 0.0_git20211108
-  origversion: 0.0_git20211108-r0
+  origversion: 0.0_git20211108-r1
   status: ignored
   summary: Minimal replacement for readline
   maintainers:
-    - sebastian@sebsite.pw
+    - fallback-mnt-alpine@repology
   licenses:
     - BSD-2-Clause
 - repo: alpine_edge
@@ -17,11 +17,11 @@
   binname: bestline-dev
   visiblename: bestline-dev
   version: 0.0_git20211108
-  origversion: 0.0_git20211108-r0
+  origversion: 0.0_git20211108-r1
   status: ignored
   summary: Minimal replacement for readline (development files)
   maintainers:
-    - sebastian@sebsite.pw
+    - fallback-mnt-alpine@repology
   licenses:
     - BSD-2-Clause
 - repo: alpine_edge
@@ -30,11 +30,11 @@
   binname: bestline-doc
   visiblename: bestline-doc
   version: 0.0_git20211108
-  origversion: 0.0_git20211108-r0
+  origversion: 0.0_git20211108-r1
   status: ignored
   summary: Minimal replacement for readline (documentation)
   maintainers:
-    - sebastian@sebsite.pw
+    - fallback-mnt-alpine@repology
   licenses:
     - BSD-2-Clause
 - repo: yacp
